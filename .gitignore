@@ -1,0 +1,9 @@
+# Block the assignment terminal testing file
+clg_agent.py
+
+# Block Python cache files
+__pycache__/
+*.pyc
+
+# Block local Streamlit configurations
+.streamlit/
